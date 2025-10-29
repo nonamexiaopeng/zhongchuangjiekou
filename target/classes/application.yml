@@ -1,0 +1,16 @@
+server:
+  port: 8089
+  servlet:
+    context-path: /statResearchMaxSurfReturnPeriod
+# 关闭所有日志输出（非常极端，会使你的应用变成“瞎子”）
+#logging:
+#  level:
+#    root: OFF
+config:
+  tianQing:
+    userName: FYZX_FXPC
+    passWord: Fyzx@67108101
+#    userName: BESZ_KYS_ZHNYQX
+#    passWord: KYS@nyqxs67108612
+
+
